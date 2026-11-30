@@ -15,7 +15,41 @@ const { work, lang } = Astro.props;
   <Image src={work.images[0]} alt="" widths={[400, 720]} sizes="(max-width: 800px) 50vw, 33vw" />
 </a>
 
+<script>
+  // 作品の動き（見本A・胡桃さんが選んだもの）：画面に入ると、1枚ずつ下から静かに現れる
+  // 動きを減らす設定の人と、見張りの仕組みがない古いブラウザでは、最初から表示する
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    const cards = [...document.querySelectorAll<HTMLElement>('.card')];
+    cards.forEach((c) => c.classList.add('rise'));
+    const io = new IntersectionObserver(
+      (entries) =>
+        entries.forEach((e) => {
+          if (!e.isIntersecting) return;
+          // 同じ段の作品は、左から少しずつずらして出す
+          const li = e.target.closest('li');
+          const row = li?.parentElement ? [...li.parentElement.children].filter((x) => (x as HTMLElement).offsetParent !== null) : [];
+          const i = li ? row.indexOf(li) : 0;
+          setTimeout(() => e.target.classList.add('in'), (Math.max(i, 0) % 3) * 180);
+          io.unobserve(e.target);
+        }),
+      { threshold: 0.15 },
+    );
+    cards.forEach((c) => io.observe(c));
+  }
+</script>
+
 <style>
+  .card.rise {
+    opacity: 0;
+    transform: translateY(80px);
+    transition:
+      opacity 1.2s ease,
+      transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .card.rise.in {
+    opacity: 1;
+    transform: none;
+  }
   .card {
     display: block;
     text-decoration: none;
