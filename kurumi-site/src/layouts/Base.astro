@@ -360,8 +360,18 @@ const jsonLd = {
   }
 
   .footer {
-    border-top: 1px solid var(--line);
-    padding: 64px 0 96px;
+    padding: 0 0 96px;
+  }
+  /* フッターの上端は線ではなく青海波の帯にする */
+  .footer::before {
+    content: '';
+    display: block;
+    height: 40px;
+    margin-bottom: 56px;
+    background: var(--seigaiha) repeat-x left bottom / 40px 20px;
+    opacity: 0.35;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent);
   }
   .footer-inner {
     display: flex;

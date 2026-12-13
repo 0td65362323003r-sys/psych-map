@@ -11,8 +11,8 @@ interface Props {
 }
 const { lang } = Astro.props;
 const ui = t(lang);
-// TOPの作品3枚（2026年11月 胡桃さんから指定）。メンズを真ん中に置く
-const pickup = ['look-06', 'men-01', 'look-10'].map((id) => works.find((w) => w.id === id)!);
+// TOPの作品3枚（2026年12月 胡桃さんから指定）。左にメンズ、真ん中に金と赤のドレス
+const pickup = ['men-01', 'look-06', 'look-10'].map((id) => works.find((w) => w.id === id)!);
 const posts = (await getPosts(lang)).slice(0, 3);
 const og = await getImage({ src: heroImage, width: 1200, format: 'jpg' });
 ---
@@ -75,7 +75,7 @@ const og = await getImage({ src: heroImage, width: 1200, format: 'jpg' });
     <div class="wrap pair">
       <div>
         <h2>{ui.home.designerTitle}</h2>
-        <p>{ui.home.designerBody}</p>
+        {ui.home.designerBody && <p>{ui.home.designerBody}</p>}
         <a class="more" href={localePath(lang, 'designer/')}>{ui.home.designerMore}</a>
       </div>
       <div>
@@ -266,10 +266,10 @@ const og = await getImage({ src: heroImage, width: 1200, format: 'jpg' });
     gap: 64px;
     align-items: center;
   }
+  /* 写真は切らずに全体を見せる（ドレスの裾まで。2026年12月 胡桃さんから） */
   .split-img {
     width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
+    height: auto;
   }
   .grid {
     list-style: none;

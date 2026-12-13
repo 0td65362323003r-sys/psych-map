@@ -22,6 +22,8 @@ export interface Work {
   men?: boolean;
   // 種類が確認できるまで参考価格を出さず「お見積もり」にする
   quote?: boolean;
+  // 一覧で人物が大きく写りすぎる写真は、少し引いて見せる
+  zoomOut?: boolean;
 }
 
 export const works: Work[] = [
@@ -118,6 +120,8 @@ export const works: Work[] = [
     materials: null,
     note: null,
     images: [photo('m01')],
+    // 一覧でほかの作品より大きく見えるので、少し引いて見せる（2026年12月 胡桃さんから）
+    zoomOut: true,
   },
   {
     id: 'men-02',

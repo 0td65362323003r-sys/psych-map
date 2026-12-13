@@ -79,7 +79,7 @@ const workCats = Object.fromEntries(works.filter((w) => !w.quote).map((w) => [w.
         <textarea id="f-message" name="message" rows="6" maxlength="3000" placeholder={f.messagePh}></textarea>
       </div>
 
-      <p class="sub small">{c.privacyNote} <a href={localePath(lang, 'privacy/')}>{ui.footer.privacy}</a></p>
+      <p class="sub small">{c.privacyNote}<a href={localePath(lang, 'privacy/')}>{ui.footer.privacy}</a>{c.privacyAfter}</p>
       {!endpoint && <p class="sub small">{c.notReady}</p>}
       <button class="btn" type="submit">{c.submit}</button>
     </form>

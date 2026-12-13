@@ -225,3 +225,29 @@ figcaption,
 .page-head + .section {
   padding-top: 24px;
 }
+
+/* 和の意匠：青海波（せいがいは）。金の細い線で、見出しの下・相談の入口・フッターにだけ使う（2026年12月 胡桃さんから「和のテイストを」） */
+:root {
+  --seigaiha: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='20' viewBox='0 0 40 20'><g fill='%231b0a03' stroke='%23cfa45c' stroke-width='0.8'><circle cx='20' cy='0' r='19.5'/><circle cx='20' cy='0' r='14' fill='none'/><circle cx='20' cy='0' r='8.5' fill='none'/><circle cx='20' cy='0' r='3' fill='none'/><circle cx='0' cy='10' r='19.5'/><circle cx='0' cy='10' r='14' fill='none'/><circle cx='0' cy='10' r='8.5' fill='none'/><circle cx='0' cy='10' r='3' fill='none'/><circle cx='40' cy='10' r='19.5'/><circle cx='40' cy='10' r='14' fill='none'/><circle cx='40' cy='10' r='8.5' fill='none'/><circle cx='40' cy='10' r='3' fill='none'/><circle cx='20' cy='20' r='19.5'/><circle cx='20' cy='20' r='14' fill='none'/><circle cx='20' cy='20' r='8.5' fill='none'/><circle cx='20' cy='20' r='3' fill='none'/></g></svg>");
+}
+.page-head::after,
+.cta-block .wrap::before,
+.final .wrap::before {
+  content: '';
+  display: block;
+  height: 40px;
+  background: var(--seigaiha) repeat-x left bottom / 40px 20px;
+  opacity: 0.45;
+}
+.page-head::after {
+  margin-top: 40px;
+  -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 75%);
+  mask-image: linear-gradient(to right, #000 0%, transparent 75%);
+}
+.cta-block .wrap::before,
+.final .wrap::before {
+  width: min(100%, 360px);
+  margin-bottom: 40px;
+  -webkit-mask-image: linear-gradient(to right, #000 30%, transparent);
+  mask-image: linear-gradient(to right, #000 30%, transparent);
+}
