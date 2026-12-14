@@ -35,7 +35,7 @@ const o = ui.order;
       <div>
         <h2>{o.flowTitle}</h2>
         <ol class="flow">
-          {o.flow.map((f, i) => <li><span class="num">0{i + 1}</span><h3>{f.h}</h3><p>{f.p}</p></li>)}
+          {o.flow.map((f, i) => <li><span class="num">0{i + 1}</span><h3>{f.h}</h3>{f.p.split('\n\n').map((p) => <p>{p}</p>)}</li>)}
         </ol>
       </div>
       <Image src={flowImage.images[1]} alt={flowImage.name[lang]} widths={[480, 900]} sizes="(max-width: 800px) 100vw, 45vw" class="flow-img" />

@@ -76,13 +76,14 @@ const { work, lang } = Astro.props;
     height: 100%;
     object-fit: contain;
     transform: scale(0.84);
+    object-position: center;
     outline: none;
   }
   .card.zoom-out :global(img.zoom-bg) {
     position: absolute;
     inset: 0;
     object-fit: cover;
-    filter: blur(18px) brightness(0.3);
+    filter: blur(18px) sepia(0.7) brightness(0.3);
     transform: scale(1.2);
   }
   .card:hover :global(img) {

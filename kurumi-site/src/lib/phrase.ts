@@ -36,7 +36,12 @@ export function phrases(text: string): string[] {
             NO_AFTER.test(prev) ||
             (/[」』）]$/.test(prev) && /^[ぁ-ん]/.test(p)) ||
             /^(いった|いう)/.test(p) ||
-            (/[A-Za-z0-9]$/.test(prev) && /^(にて|で|に|の|を|が|は|と|へ)/.test(p)));
+            (/[A-Za-z0-9]$/.test(prev) && /^(にて|で|に|の|を|が|は|と|へ)/.test(p)) ||
+            // 「柄の／入れ方」のように、短い文節で行が切れるとぎこちないので、次とつなぐ
+            (est(prev) <= 2 && /[ぁ-ん]$/.test(prev) && /^[^（「『]/.test(p) && est(prev + p) <= 8) ||
+            // 切れ目がぎこちないとチェックで指摘された組み合わせ（12/13）
+            (/(自信を|笑顔に|これまでに|特別な|ご希望に)$/.test(prev) && /^(くれる|なる|ない|日の|応じて)/.test(p)) ||
+            (/お声が$/.test(prev) && /^け/.test(p)));
         if (joinPrev) out[out.length - 1] += p;
         else out.push(p);
       }
@@ -65,7 +70,10 @@ export function phraseHTML(html: string): string {
       const sentence = (t.parentElement as Element | null)?.closest('p, dd, blockquote');
       const breakAfterPeriod = !!sentence && !sentence.closest('.footer-philosophy, .hero-sub');
       const list = phrases(text);
+      // 「」の中の「。」では1行あけない（「和を日常に。和で繋ぐ世界。」が2段に分かれないように）
+      let depth = 0;
       list.forEach((p, i) => {
+        depth += (p.match(/[「『]/g) ?? []).length - (p.match(/[」』]/g) ?? []).length;
         // スペースと、幅が広すぎる文節は包まない（狭い画面ではみ出さないように）
         if (/^ +$/.test(p) || est(p) > 20) {
           frag.appendChild(document.createTextNode(p));
@@ -76,7 +84,7 @@ export function phraseHTML(html: string): string {
           frag.appendChild(span);
         }
         const rest = list.slice(i + 1).join('').trim();
-        if (breakAfterPeriod && /。」?$/.test(p) && rest) {
+        if (breakAfterPeriod && /。」?$/.test(p) && depth <= 0 && rest) {
           const sb = document.createElement('span');
           sb.className = 'sb';
           frag.appendChild(sb);

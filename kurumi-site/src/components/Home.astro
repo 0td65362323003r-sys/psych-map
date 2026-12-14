@@ -45,7 +45,7 @@ const og = await getImage({ src: heroImage, width: 1200, format: 'jpg' });
   <section class="section concept">
     <div class="wrap">
       <h2>{ui.home.conceptTitle}</h2>
-      <p class="lead">{ui.home.conceptBody}</p>
+      {ui.home.conceptBody.split('\n\n').map((p) => <p class="lead">{p}</p>)}
     </div>
   </section>
 

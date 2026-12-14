@@ -33,7 +33,7 @@ export const ui = {
       videoPause: '映像を止める',
       videoPlay: '映像を再生',
       conceptTitle: '和の美意識を、一着のお洋服に。',
-      conceptBody: 'KURUMIは、日本の文様や色づかいから着想を得て、ドレス、ジャケット、スーツを仕立てるオーダーメイドブランドです。西陣織の金襴やちりめん、紅型など、織りや染めが生む表情を大切にしながら、デザインに応じてレースやレザーなどの異素材も取り入れます。お召しになる場面やお好みを伺い、柄の見せ方からシルエットまで、その人の佇まいを引き立てる一着を日本で仕立てます。レディースに加え、メンズのジャケットやスーツもお仕立てしています。',
+      conceptBody: 'KURUMIは、日本の文様や色づかいから着想を得て、ドレス、ジャケット、スーツを仕立てるオーダーメイドブランドです。\n\n西陣織の金襴やちりめん、紅型など、織りや染めが生む表情を大切にしながら、デザインに応じてレースやレザーなどの異素材も取り入れます。\n\nお召しになる場面やお好みを伺い、柄の見せ方からシルエットまで、その人の佇まいを引き立てる一着を日本で仕立てます。レディースに加え、メンズのジャケットやスーツもお仕立てしています。',
       storyTitle: 'KURUMIのお洋服が、世界の共通言語になるように。',
       storyBody: '和の美しさは、言葉が違っても人を笑顔にします。その美しさを一着に込め、世界へ笑顔を届けたい。KURUMIが洋服に和を取り入れる理由です。',
       storyMore: 'ブランドストーリー',
@@ -44,7 +44,7 @@ export const ui = {
       designerBody: '',
       designerMore: 'デザイナーについて',
       orderTitle: 'すべてオーダーメイドで仕立てます',
-      orderBody: '採寸は基本的に東京で行います。東京以外でも、ご希望に応じて出張採寸を承ります。海外にお住まいの方からのご依頼もお受けしています。お仕立ては、採寸からおよそ1⁠か⁠月〜1⁠か⁠月⁠半です。',
+      orderBody: '採寸は基本的に東京で行います。東京以外でも、ご希望に応じて出張採寸を承りますので、お気軽にご相談ください。海外にお住まいの方もご相談いただけます。お渡しの目安は、採寸から約1⁠か⁠月〜1⁠か⁠月⁠半です。',
       orderMore: 'オーダーについて',
       voicesTitle: 'お客様の声',
       finalTitle: 'オーダーのご相談',
@@ -113,9 +113,7 @@ export const ui = {
       ],
       viewTitle: 'デザインの視点',
       view: [
-        '和の文様や素材を、自由な発想で洋服に取り入れています。',
-        'モデルとして「どうすれば美しく見えるか」を問い続けてきた経験は、シルエットとバランスへのこだわりに生きています。',
-        '目指すのは、着る人をより美しく見せ、袖を通すたびに心が弾む一着です。',
+        '和の文様や素材を、自由な発想で洋服に取り入れています。モデルとして「どうすれば美しく見えるか」を問い続けてきた経験は、シルエットとバランスへのこだわりに生きています。目指すのは、着る人をより美しく見せ、袖を通すたびに心が弾む一着です。',
       ],
       careerTitle: '主な実績',
       career: [
@@ -146,7 +144,7 @@ export const ui = {
       priceLabel: '価格',
       priceTax: '（税別）',
       priceQuote: 'デザインに合わせてお見積もりいたします',
-      orderInfo: 'お仕立ては、採寸からおよそ1⁠か⁠月〜1⁠か⁠月⁠半です。採寸は基本的に東京で行います。東京以外でも、ご希望に応じて出張採寸を承ります。海外からのご依頼もお受けしています。',
+      orderInfo: 'お渡しの目安は、採寸から約1⁠か⁠月〜1⁠か⁠月⁠半です。採寸は基本的に東京で行います。東京以外でも、ご希望に応じて出張採寸を承りますので、お気軽にご相談ください。海外にお住まいの方もご相談いただけます。',
       workDesc: 'KURUMIのオーダーメイド作品。和の生地を用い、デザインをもとにお仕立てします。',
       materialGlossaryTitle: '素材について',
       glossary: [
@@ -171,7 +169,7 @@ export const ui = {
       flowTitle: 'オーダーの流れ',
       flow: [
         { h: 'ご相談', p: 'ご希望のアイテムや着用予定日、気になる作品をフォームからお知らせください。デザインが決まっていない段階でもご相談いただけます。' },
-        { h: '採寸・デザイン', p: '採寸の際に生地をご覧いただき、柄の入れ方やシルエットを決めていきます。採寸は基本的に東京で行います。東京以外でも、ご希望に応じて出張採寸を承りますので、お気軽にご相談ください。海外にお住まいの方もご相談いただけます。' },
+        { h: '採寸・デザイン', p: '採寸の際に生地をご覧いただき、柄の入れ方やシルエットを決めていきます。\n\n採寸は基本的に東京で行います。東京以外でも、ご希望に応じて出張採寸を承りますので、お気軽にご相談ください。海外にお住まいの方もご相談いただけます。' },
         { h: 'お仕立て・お渡し', p: 'デザインに合わせて一着ずつ仕立てます。お渡しの目安は、採寸から約1⁠か⁠月〜1⁠か⁠月⁠半です。' },
       ],
       scenesTitle: '会食から、特別な日の装いまで',
@@ -190,7 +188,7 @@ export const ui = {
         { q: '思い出の着物などを持ち込んで仕立てられますか？', a: '生地の状態や内容によって、ご相談を承ります。お問い合わせの際にお知らせください。' },
         { q: '採寸はどちらで行いますか？', a: '採寸は基本的に東京で行います。東京以外でも、ご希望に応じて出張採寸を承りますので、お気軽にご相談ください。' },
         { q: '海外からもオーダーできますか？', a: 'はい、承ります。ご来日の際に採寸を行うか、別の方法をご相談のうえ決めてまいります。' },
-        { q: '急ぎで仕立てていただくことはできますか？', a: '採寸からお渡しまで、通常はおよそ1\u2060か\u2060月〜1\u2060か\u2060月\u2060半です。お急ぎの場合は、ご相談ください。' },
+        { q: '急ぎで仕立てていただくことはできますか？', a: '採寸からお渡しまで、通常は約1\u2060か\u2060月〜1\u2060か\u2060月\u2060半です。お急ぎの場合は、ご相談ください。' },
       ],
     },
 
@@ -281,7 +279,7 @@ export const ui = {
       { href: 'journal/', label: 'Journal' },
       { href: 'contact/', label: 'Contact' },
     ],
-    cta: 'Order consultations',
+    cta: 'Request a consultation',
     ctaShort: 'Inquire',
     langSwitch: '日本語',
     skip: 'Skip to content',
@@ -290,7 +288,7 @@ export const ui = {
     close: 'Close',
 
     home: {
-      heroSub: 'Dresses, jackets and suits made one at a time, bringing in Nishijin brocade, chirimen, bingata and other Japanese textiles.',
+      heroSub: 'Dresses, jackets and suits, tailored one by one in Nishijin brocade, chirimen, bingata and other Japanese textiles.',
       videoTitle: 'Milan GX Fashion Week 2026',
       videoBody: 'Footage of the collection shown in Milan in February 2026.',
       videoLabel: 'Show footage from Milan\u00a0GX\u00a0Fashion\u00a0Week\u00a02026',
@@ -298,9 +296,9 @@ export const ui = {
       videoPause: 'Pause video',
       videoPlay: 'Play video',
       conceptTitle: 'Japanese aesthetics, in a single garment.',
-      conceptBody: 'KURUMI is a made-to-order brand creating dresses, jackets and suits inspired by Japanese patterns and colors. We cherish the character that weaving and dyeing give to Nishijin gold brocade, chirimen and bingata, and bring in lace, leather and other materials as each design calls for. We listen to the occasion and your preferences, and from pattern placement to silhouette, make in Japan a piece that brings out your presence. Alongside womenswear, we also tailor jackets and suits for men.',
-      storyTitle: 'So that KURUMI clothes become a language the world shares.',
-      storyBody: 'The beauty of wa makes people smile, whatever language they speak. We want to put that beauty into each piece and carry smiles to the world. That is why KURUMI brings wa into its clothes.',
+      conceptBody: 'KURUMI is a made-to-order brand creating dresses, jackets and suits inspired by Japanese patterns and colors.\n\nWe cherish the character that weaving and dyeing give to Nishijin gold brocade, chirimen and bingata, and bring in lace, leather and other materials as each design calls for.\n\nWe listen to where you will wear it and what you love, and consider everything from how the pattern falls to the silhouette, tailoring each piece in Japan to bring out your natural poise. Alongside womenswear, we also tailor jackets and suits for men.',
+      storyTitle: 'Our hope: that KURUMI becomes a language the whole world shares.',
+      storyBody: 'The beauty of wa, the Japanese aesthetic, makes people smile, whatever language they speak. We want to put that beauty into each piece and carry smiles to the world. That is why KURUMI brings wa into its clothes.',
       storyMore: 'Our story',
       collectionTitle: 'Collection',
       collectionBody: 'A selection of the pieces we have made.',
@@ -312,7 +310,7 @@ export const ui = {
       orderBody: 'Measurements are usually taken in Tokyo, and we can travel to measure you elsewhere on request. We also accept orders from outside Japan. Pieces are ready about 4 to 6 weeks after measuring.',
       orderMore: 'How to order',
       voicesTitle: 'From our clients',
-      finalTitle: 'Order consultations',
+      finalTitle: 'Consult us about an order',
       finalBody: 'Tell us about the occasion, the colors you love, and any piece that caught your eye. As we talk, we will suggest fabrics, patterns and a silhouette.',
     },
 
@@ -334,9 +332,9 @@ export const ui = {
           ],
         },
         {
-          h: 'Why KURUMI chose wa',
+          h: 'Why KURUMI chose Japanese style',
           p: [
-            'When people meet Japanese patterns and colors, visitors from Japan and abroad alike, their faces soften. Seeing this, I felt that even without a shared language, people can share the feeling that something is beautiful. That is how I began bringing wa into Western clothing.',
+            'When people encounter Japanese patterns and colors, Japanese and international alike, their faces light up. Seeing this, I felt that even without a shared language, people can share the feeling that something is beautiful. That is how I began bringing Japanese style into Western clothing.',
             'A piece with Japanese patterns can bring a smile before a word is spoken, and connect people. I hope KURUMI clothes can become a common language beyond words and cultures, carrying smiles around the world.',
             'That wish is what we put into "Japanese style for every day, and a world connected through it."',
           ],
@@ -344,9 +342,9 @@ export const ui = {
         {
           h: 'How we make our clothes',
           p: [
-            'Rather than remaking kimono, we draw on Japanese patterns and colors, design each garment from scratch and make it one at a time. That is how KURUMI makes clothes.',
-            'We pair Japanese materials such as Nishijin brocade and chirimen with lace, leather and British suiting, creating expressions of wa not seen before.',
-            'From pieces that blend into daily life to one that takes center stage on a special day, we make clothes in Japan where Japanese and Western styles resonate.',
+            'Rather than remaking kimono, we draw on Japanese patterns and colors, design each garment from scratch and tailor it piece by piece. That is the KURUMI approach.',
+            'We pair Japanese materials such as Nishijin brocade and chirimen with lace, leather and British suiting, creating a new expression of Japanese style.',
+            'From pieces that blend into daily life to one that takes center stage on a special day, we make clothes in Japan in which Japanese and Western sensibilities resonate.',
           ],
         },
       ],
@@ -359,11 +357,11 @@ export const ui = {
       milanTitle: 'Showing in Milan',
       milanAlt: 'The runway at Milan\u00a0GX\u00a0Fashion\u00a0Week\u00a02026',
       milan: [
-        'On February 25, 2026, KURUMI presented its collection Connect at Milan GX Fashion Week 2026: ten looks in all, with six dresses, three jackets and suits, and one coat. One piece combined bingata from Okinawa, where Yokoyama grew up, with the red, white and green of the Italian flag.',
+        'On February 25, 2026, KURUMI presented its collection Tsunagaru (Connected) at Milan GX Fashion Week 2026: ten looks in all, with six dresses, three jackets and suits, and one coat. One piece combined bingata from Okinawa, where Yokoyama grew up, with the red, white and green of the Italian flag.',
       ],
       futureTitle: 'What comes next',
       future: [
-        'Together with artisans, we will develop KURUMI\'s own fabrics, from dyeing to weaving, and extend the line to pieces that fit easily into daily life, such as set-ups and dresses. We are also preparing a plan that lets visitors from abroad order a piece during their stay in Japan.',
+        'Together with artisans, we will develop KURUMI\'s own fabrics, from dyeing to weaving, and extend the line to pieces that fit easily into daily life, such as co-ords and day dresses. We are also preparing a service that lets visitors from abroad order a piece during their stay in Japan.',
         'When we go out into the world, Japanese craftsmanship goes with us. As the brand grows, it creates new work and jobs for artisans and helps pass Japanese skills on to the next generation. Our aim is not for KURUMI alone to grow, but for Japanese craftsmanship to be chosen around the world and sustained for the long term. That is the future we are working toward.',
       ],
     },
@@ -373,14 +371,12 @@ export const ui = {
       kana: '',
       role: 'Designer',
       profile: [
-        'Born in Kanagawa and raised in Okinawa. Working in front of an audience, she saw firsthand how clothes change a person\'s expression and bearing. Wanting to pass on the joy she felt in clothes she loved through pieces of her own, she launched KURUMI in 2025.',
-        'Drawing on Japanese patterns and colors, she designs dresses, jackets and suits. Even when combining different materials, she weighs the lines that follow the body and the proportion of pattern, pursuing pieces in which the wearer\'s own beauty shows through the glamour.',
+        'Born in Kanagawa and raised in Okinawa. Working in front of an audience, she saw firsthand how clothes change a person\'s expression and bearing. Wishing to share, through pieces of her own, the joy she had felt in clothes she loved, she launched KURUMI in 2025.',
+        'Drawing on Japanese patterns and colors, she designs dresses, jackets and suits. Even when combining different materials, she weighs the lines that follow the body and the proportion of pattern, pursuing pieces in which, amid the glamour, the wearer\'s own beauty comes through.',
       ],
       viewTitle: 'How she designs',
       view: [
-        'She brings Japanese patterns and materials into Western clothing with a free imagination.',
-        'Years of asking, as a model, what makes a person look beautiful now shape her attention to silhouette and balance.',
-        'Her aim is a piece that makes the wearer look their best, and lifts the spirit every time it is worn.',
+        'She brings Japanese patterns and materials into Western clothing with complete freedom. Years of asking, as a model, what makes a person look beautiful now shape her attention to silhouette and balance. Her aim is a piece that makes the wearer look their best, and lifts the spirit every time it is worn.',
       ],
       careerTitle: 'Selected work',
       career: [
@@ -398,7 +394,7 @@ export const ui = {
 
     collection: {
       title: 'Collection',
-      lead: 'A selection of the pieces we have made, including pieces that pair Japanese textiles such as Nishijin brocade, chirimen and bingata with lace, leather and British and Italian suiting. Any of these designs can be made to order, and alongside womenswear we also tailor jackets and suits for men.',
+      lead: 'A selection of our work, including designs that pair Japanese textiles such as Nishijin brocade, chirimen and bingata with lace, leather and British and Italian suiting. Any of these can be made to order, and alongside womenswear we also tailor jackets and suits for men.',
       all: 'All',
       filterLabel: 'Filter by type',
       filterStatus: (n: number) => `Showing ${n} ${n === 1 ? 'piece' : 'pieces'}`,
@@ -419,7 +415,7 @@ export const ui = {
         { h: 'Chirimen', p: 'A fabric with a finely crinkled surface, prized for its supple feel and depth of color.' },
         { h: 'Bingata', p: 'A dyeing tradition of Okinawa, known for vivid color and crisply outlined motifs.' },
       ],
-      glossaryNote: 'Beyond the fabrics introduced here, we work with many other Japanese materials, choosing them to suit each design and combining them with other materials.',
+      glossaryNote: 'Beyond the fabrics introduced here, we work with many other Japanese materials, choosing them for each design and pairing them with contrasting fabrics.',
     },
 
     categories: {
@@ -431,12 +427,12 @@ export const ui = {
 
     order: {
       title: 'Made to order',
-      lead: 'It begins with hearing where you will wear it and how you want to look. We propose the combination of fabrics, the placement of patterns and a silhouette that follows the body, for each person. We tailor for both women and men.',
+      lead: 'Every piece begins with a conversation about where you will wear it and how you want to feel. We then propose the fabrics, pattern placement and a silhouette that follows your body. We tailor for both women and men.',
       priceTitle: 'Pricing',
       flowTitle: 'How it works',
       flow: [
         { h: 'Consultation', p: 'Use the form to tell us the item you want, when you plan to wear it and any piece that caught your eye. You are welcome to ask before the design is decided.' },
-        { h: 'Measuring and design', p: 'At your fitting you see the fabrics, and we decide how to place the patterns and the silhouette. Measurements are usually taken in Tokyo, and we are happy to travel to measure you elsewhere on request. Clients outside Japan are welcome to ask.' },
+        { h: 'Measuring and design', p: 'At your measuring appointment you can see the fabrics in person, and together we decide on pattern placement and silhouette.\n\nMeasurements are usually taken in Tokyo, and we are happy to travel to measure you elsewhere on request. Clients outside Japan are welcome to get in touch.' },
         { h: 'Making and delivery', p: 'Each piece is made individually to its design. It is usually ready about 4 to 6 weeks after measuring.' },
       ],
       scenesTitle: 'From important dinners to special occasions',
@@ -444,7 +440,7 @@ export const ui = {
       voicesTitle: 'From our clients',
       voices: [
         'Because it is a jacket, it works for dinners and everyday wear alike. I love it.',
-        'A single piece transformed my whole look.',
+        'A single piece brought a touch of glamour to my whole look.',
         'At networking events, people now approach me first.',
         'International guests told me it was beautiful, and the conversation flowed naturally.',
         'The design is truly beautiful.',
@@ -460,8 +456,8 @@ export const ui = {
     },
 
     contact: {
-      title: 'Order consultations',
-      lead: 'Start with whatever you already know, such as the item you want or the date you plan to wear it. If a particular piece caught your eye, adding its name helps us reply smoothly.',
+      title: 'Consult us about an order',
+      lead: 'Start with whatever you already know, such as the item you want or the date you plan to wear it. If a particular piece caught your eye, including its name helps us respond more quickly.',
       next: 'We usually reply by email within three business days. Consultations from outside Japan are welcome.',
       aboutPiece: 'Piece you are asking about: ',
       required: 'Required',
@@ -469,24 +465,24 @@ export const ui = {
         name: 'Name',
         email: 'Email',
         item: 'Item',
-        items: ['Jacket', 'Dress', 'Suit', 'Day dress', 'Coat', 'I would like to discuss'],
+        items: ['Jacket', 'Dress', 'Suit', 'Day dress', 'Coat', 'Not sure yet, let us discuss'],
         budget: 'Budget',
-        budgets: ['¥300,000 to under ¥400,000', '¥400,000 to under ¥600,000', '¥600,000 and above', 'I would like to discuss'],
+        budgets: ['¥300,000 to under ¥400,000', '¥400,000 to under ¥600,000', '¥600,000 and above', 'Not sure yet, let us discuss'],
         date: 'Date you plan to wear it (if decided)',
         scene: 'Occasion (dinner, speaking event, party and so on)',
         scenes: ['Speaking event', 'Networking', 'Dinner or party', 'Event abroad', 'Everyday', 'Other'],
         fabric: 'Bringing your own materials',
-        fabrics: ['Yes', 'No', 'I would like to discuss'],
-        message: 'Your consultation',
+        fabrics: ['Yes', 'No', 'Not sure yet, let us discuss'],
+        message: 'Message',
         messagePh: 'Tell us about the design you have in mind, pieces you liked, or any questions.',
       },
       invalid: {
         name: 'Please enter your name.',
         email: 'Please enter a valid email address, for example name@example.com.',
       },
-      submit: 'Send your consultation',
+      submit: 'Send request',
       sending: 'Sending…',
-      thanks: 'We have received your consultation. We will review it and reply to the email address you entered.',
+      thanks: 'Thank you. We have received your request and will reply to the email address you entered.',
       thanksNote: 'Our reply comes from kurumiandco@gmail.com. If you do not see it, please check your spam folder.',
       thanksMore: 'See more of the collection',
       error: 'Your message could not be sent. Please try again in a little while.',
@@ -526,8 +522,8 @@ export const ui = {
       story: { title: 'Our Story – KURUMI', desc: 'How designer Kurumi Yokoyama started KURUMI, and why she makes clothes from Japanese textiles.' },
       designer: { title: 'Designer Kurumi Yokoyama – KURUMI', desc: 'Kurumi Yokoyama, the designer behind KURUMI: how the brand began, and how she designs.' },
       collection: { title: 'Collection – Dresses, Jackets and Menswear in Japanese Textiles – KURUMI', desc: 'KURUMI dresses, jackets, suits and coats in Japanese textiles, including jackets and suits for men. Every design can be made to order.' },
-      order: { title: 'Made to Order – Pricing and Process – KURUMI', desc: 'Jackets from ¥300,000 plus tax. Ready about 4 to 6 weeks after measuring. Measurements are usually taken in Tokyo, with travel on request. Orders from outside Japan are welcome.' },
-      contact: { title: 'Order consultations – KURUMI', desc: 'Ask us about an order. You are welcome to get in touch before the design is decided.' },
+      order: { title: 'Made to Order – Pricing and Process – KURUMI', desc: 'Jackets from ¥300,000 plus tax. Ready about 4 to 6 weeks after measuring. Measurements are usually taken in Tokyo; we can also measure you elsewhere on request. Orders from outside Japan are welcome.' },
+      contact: { title: 'Order Consultation – KURUMI', desc: 'Ask us about an order. You are welcome to get in touch before the design is decided.' },
       journal: { title: 'Journal – KURUMI', desc: 'News, collections, behind the scenes and Japanese culture from KURUMI.' },
       company: { title: 'Company – KURUMI', desc: 'Company information for Kurumi&Co. LLC.' },
       privacy: { title: 'Privacy Policy – KURUMI', desc: 'Privacy policy of Kurumi&Co. LLC.' },
