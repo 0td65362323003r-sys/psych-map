@@ -158,7 +158,7 @@ const workCats = Object.fromEntries(works.filter((w) => !w.quote).map((w) => [w.
     }
     const body = new URLSearchParams();
     for (const [k, v] of data) if (k !== 'scene') body.append(k, String(v));
-    body.set('scene', data.getAll('scene').join('、'));
+    body.set('scene', data.getAll('scene').join(document.documentElement.lang === 'ja' ? '、' : ', '));
 
     button.disabled = true;
     button.textContent = form.dataset.sending!;
