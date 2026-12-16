@@ -12,8 +12,6 @@ const { work, lang } = Astro.props;
 
 {/* 一覧では写真だけを並べる（作品名と種類は、開いた先のページで出す） */}
 <a class:list={['card', { 'zoom-out': work.zoomOut }]} href={localePath(lang, `collection/${work.id}/`)} aria-label={work.name[lang]}>
-  {/* 少し引いて見せる作品は、同じ写真をぼかして背景に敷き、その上に小さめに置く */}
-  {work.zoomOut && <Image src={work.images[0]} alt="" widths={[400]} sizes="(max-width: 800px) 50vw, 33vw" class="zoom-bg" />}
   <Image src={work.images[0]} alt="" widths={[400, 720]} sizes="(max-width: 800px) 50vw, 33vw" />
 </a>
 
@@ -63,28 +61,10 @@ const { work, lang } = Astro.props;
     object-position: center 35%;
     transition: opacity 0.3s;
   }
-  .card.zoom-out {
-    position: relative;
-    overflow: hidden;
-    aspect-ratio: 2 / 3;
-  }
-  .card.zoom-out {
-    outline: 1px solid var(--line);
-  }
+  /* 引いて見せる作品（メンズ）：2:3に切らず、写真の形のまま横幅いっぱいに出す（足元まで全部写る） */
   .card.zoom-out :global(img) {
-    position: relative;
-    height: 100%;
-    object-fit: contain;
-    transform: scale(0.84);
-    object-position: center;
-    outline: none;
-  }
-  .card.zoom-out :global(img.zoom-bg) {
-    position: absolute;
-    inset: 0;
-    object-fit: cover;
-    filter: blur(18px) sepia(0.7) brightness(0.3);
-    transform: scale(1.2);
+    aspect-ratio: auto;
+    height: auto;
   }
   .card:hover :global(img) {
     opacity: 0.85;
