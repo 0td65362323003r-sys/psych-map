@@ -315,9 +315,9 @@ export const ui = {
     },
 
     prices: [
-      { item: 'Jackets', price: 'from ¥300,000' },
-      { item: 'Dresses', price: 'from ¥380,000' },
-      { item: 'Suits', price: 'from ¥380,000' },
+      { item: 'Jackets', price: 'from\u00a0¥300,000' },
+      { item: 'Dresses', price: 'from\u00a0¥380,000' },
+      { item: 'Suits', price: 'from\u00a0¥380,000' },
     ],
     priceNote: 'Prices vary with fabric and design. Day dresses and coats are quoted individually.',
 
